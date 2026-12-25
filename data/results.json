@@ -3323,6 +3323,18 @@
       "total_spread_bets": 0,
       "total_prop_legs": 0,
       "parlay_found": false
+    },
+    {
+      "date": "2026-12-26",
+      "day_number": 278,
+      "run_time_aest": "10:58",
+      "daily_brief": "Brief unavailable: 401 invalid x-api-key (request_id: req_011CiPMMvr12CHHxht265SQ9, path: /v1/messages, type: authentication_error)",
+      "spread_bets": [],
+      "prop_legs": [],
+      "parlay": null,
+      "total_spread_bets": 0,
+      "total_prop_legs": 0,
+      "parlay_found": false
     }
   ],
   "bets": []
